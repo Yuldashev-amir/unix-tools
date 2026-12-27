@@ -1,4 +1,5 @@
 tees
 tees2
+mycp
 *.o
 out.txt
